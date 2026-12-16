@@ -1,5 +1,10 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "foodcalsearches"]
+	path = foodcalsearches
+	url = https://github.com/cran/foodcalsearches
+[submodule "glp1searches"]
+	path = glp1searches
+	url = https://github.com/cran/glp1searches
